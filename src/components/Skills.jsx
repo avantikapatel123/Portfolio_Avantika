@@ -1,0 +1,68 @@
+const Skills = () => {
+  const skills = [
+    {
+      name: "HTML",
+      image: "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg",
+      description:
+        "HTML is the foundation of web development. I use it to structure web pages and create clean layouts.",
+    },
+    {
+      name: "CSS",
+      image: "https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo_and_wordmark.svg",
+      description:
+        "CSS helps me design beautiful and responsive websites using Flexbox, Grid, and animations.",
+    },
+    {
+      name: "JavaScript",
+      image: "https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png",
+      description:
+        "JavaScript allows me to add interactivity and dynamic behavior to websites and applications.",
+    },
+    {
+      name: "React",
+      image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
+      description:
+        "React helps me build reusable components and fast, scalable single-page applications.",
+    },
+  ];
+
+  return (
+    <section
+      id="skills"
+      className="max-w-9xl mx-auto px-6 py-20 bg-gradient-to-br from-gray-900 via-black to-gray-800 text-white"
+    >
+      <h2 className="text-3xl font-bold mb-12 text-center text-white">
+        My Skills
+      </h2>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {skills.map((skill, index) => (
+          <div
+            key={index}
+            className="flex flex-col items-center bg-gray-800 p-6 rounded-xl shadow-lg 
+              hover:bg-cyan-900 transition duration-300"
+          >
+            {/* Image */}
+            <img
+              src={skill.image}
+              alt={skill.name}
+              className="w-20 h-20 mb-4 bg-white p-2 rounded"
+            />
+
+            {/* Name */}
+            <h3 className="text-xl font-semibold mb-2 text-white">
+              {skill.name}
+            </h3>
+
+            {/* Description */}
+            <p className="text-center text-gray-300">
+              {skill.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+export default Skills;
