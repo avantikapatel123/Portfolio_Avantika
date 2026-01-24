@@ -6,76 +6,70 @@ const Projects = () => {
         "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80",
       link: "https://avantikapatel123.github.io/TODO-LIST/",
       description:
-        "A task management app built using HTML, CSS and JavaScript to add, delete and manage daily tasks.",
-    },
-    {
-      title: "Login Page",
-      image:
-        "https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=800&q=80",
-      link: "https://avantikapatel123.github.io/hackathon-project/",
-      description:
-        "A responsive login page with form validation and clean UI design.",
+        "A task management app built using HTML, CSS and JavaScript to add, delete and manage daily tasks 📝.",
     },
     {
       title: "Quiz App",
       image:
-        "https://images.unsplash.com/photo-1584697964154-f76aa5f3e5c0?auto=format&fit=crop&w=800&q=80",
+        "https://plus.unsplash.com/premium_photo-1678216286021-e81f66761751?q=80&w=923&auto=format&fit=crop",
       link: "https://avantikapatel123.github.io/quiz-app-game/",
       description:
-        "An interactive quiz app using JavaScript with score tracking and dynamic questions.",
+        "An interactive quiz app using JavaScript with score tracking and dynamic questions ❓.",
     },
     {
-      title: "Gemini AI Project",
+      title: "Weather App",
       image:
-        "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80",
-      link: "https://your-gemini-ai-project-link.com",
+        "https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=800&q=80",
+      link: "https://weather-app-black-two-31.vercel.app/",
       description:
-        "An AI-powered project using Gemini API for smart responses and user interaction.",
+        "A modern weather application built with React and Tailwind CSS that shows real-time weather data 🌦️.",
     },
   ];
 
   return (
     <section
       id="projects"
-      className="w-full px-6 py-20 bg-gradient-to-br from-gray-900 via-black to-gray-800 text-white"
+      className="w-full px-6 py-20 bg-gradient-to-br from-gray-900 via-black to-cyan-900 text-white"
     >
       <div className="max-w-7xl mx-auto">
         {/* Section Heading */}
         <h2 className="text-3xl font-bold text-center mb-12 text-white">
-          My Projects
+          My Projects 💻
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {/* Projects Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
               key={index}
-              className="bg-gray-800 rounded-xl shadow-lg overflow-hidden 
-              hover:scale-105 transition duration-300"
+              className="bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:scale-105 hover:shadow-cyan-400/50 transition duration-300"
             >
               {/* Project Image */}
               <img
                 src={project.image}
                 alt={project.title}
-                className="w-full h-48 object-cover"
+                className="w-full h-56 object-cover"
               />
 
               {/* Project Content */}
-              <div className="p-6">
-                <h3 className="text-xl font-semibold mb-2 text-white">
-                  {project.title}
-                </h3>
+              <div className="p-6 flex flex-col justify-between h-full">
+                <div>
+                  <h3 className="text-xl font-semibold mb-2 text-cyan-400">
+                    {project.title}
+                  </h3>
 
-                <p className="text-gray-300 mb-4">
-                  {project.description}
-                </p>
+                  <p className="text-gray-300 mb-4 text-sm md:text-base">
+                    {project.description}
+                  </p>
+                </div>
 
                 <a
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-5 rounded-lg transition duration-300"
+                  className="mt-auto inline-block bg-cyan-500 hover:bg-cyan-400 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 text-center"
                 >
-                  View Project
+                  View Project 🔗
                 </a>
               </div>
             </div>
