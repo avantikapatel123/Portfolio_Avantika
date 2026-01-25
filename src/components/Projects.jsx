@@ -32,44 +32,50 @@ const Projects = () => {
       className="w-full px-6 py-20 bg-gradient-to-br from-gray-900 via-black to-cyan-900 text-white"
     >
       <div className="max-w-7xl mx-auto">
-        {/* Section Heading */}
-        <h2 className="text-3xl font-bold text-center mb-12 text-white">
+        {/* Heading */}
+        <h2 className="text-3xl font-bold text-center mb-12">
           My Projects 💻
         </h2>
 
-        {/* Projects Grid */}
+        {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
             <div
               key={index}
-              className="bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:scale-105 hover:shadow-cyan-400/50 transition duration-300"
+              className="bg-gray-800 rounded-xl shadow-lg overflow-hidden
+                         hover:scale-105 hover:shadow-cyan-400/50
+                         transition duration-300
+                         flex flex-col h-full"
             >
-              {/* Project Image */}
+              {/* Image */}
               <img
                 src={project.image}
                 alt={project.title}
                 className="w-full h-56 object-cover"
               />
 
-              {/* Project Content */}
-              <div className="p-6 flex flex-col justify-between h-full">
-                <div>
-                  <h3 className="text-xl font-semibold mb-2 text-cyan-400">
-                    {project.title}
-                  </h3>
+              {/* Content */}
+              <div className="p-6 flex flex-col flex-grow">
+                <h3 className="text-xl font-semibold mb-2 text-cyan-400">
+                  {project.title}
+                </h3>
 
-                  <p className="text-gray-300 mb-4 text-sm md:text-base">
-                    {project.description}
-                  </p>
-                </div>
+                <p className="text-gray-300 mb-6 text-sm md:text-base">
+                  {project.description}
+                </p>
 
+                {/* Button */}
                 <a
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-auto inline-block bg-cyan-500 hover:bg-cyan-400 text-white font-semibold py-2 px-5 rounded-lg transition duration-300 text-center"
+                  className="mt-auto flex items-center justify-center gap-2
+                             bg-cyan-500 hover:bg-cyan-400
+                             text-white font-semibold
+                             py-2 px-5 rounded-lg
+                             transition duration-300"
                 >
-                  View Project 🔗
+                  View Project 🚀
                 </a>
               </div>
             </div>
