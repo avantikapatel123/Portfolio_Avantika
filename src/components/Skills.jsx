@@ -19,7 +19,7 @@ const Skills = () => {
         "JavaScript allows me to add interactivity and dynamic behavior to websites and applications.",
     },
     {
-      name: "Reactp",
+      name: "React",
       image: "https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg",
       description:
         "React helps me build reusable components and fast, scalable single-page applications.",
