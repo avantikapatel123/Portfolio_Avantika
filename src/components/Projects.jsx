@@ -24,6 +24,14 @@ const Projects = () => {
       description:
         "A modern weather application built with React and Tailwind CSS that shows real-time weather data 🌦️.",
     },
+    {
+      title: "Book Library App",
+      image:
+       "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80",
+      link: "https://book-library-6nd6.onrender.com",
+      description:
+        "A full-stack Book Library application built using Python with both frontend and backend, allowing users to add, view, update, and manage books efficiently 📚.",
+},
   ];
 
   return (

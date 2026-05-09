@@ -21,6 +21,7 @@ const experiences = [
     ],
     icon: <FaChalkboardTeacher className="text-yellow-400 text-3xl mb-2" />,
   },
+  
 ];
 
 const Experience = () => {
